@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Event Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>Smart Event</h2>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <header class="topbar">
+            <h1>Smart Event Dashboard</h1>
+        </header>
+
+        <!-- NEW LAYOUT -->
+        <section class="grid">
+
+            <!-- EVENTS LEFT -->
+            <div class="panel">
+                <h3>My Events</h3>
+
+                <div class="button-group">
+                    <button id="clear-events-btn" class="secondary-btn">
+                        Clear All Events
+                    </button>
+
+                    <button id="add-sample-events-btn" class="secondary-btn">
+                        Add Sample Events
+                    </button>
+                </div>
+
+                <div id="all-event-container">
+                    <p class="empty-text">
+                        No events yet. Add your first event!
+                    </p>
+                </div>
+            </div>
+
+            <!-- FORM RIGHT -->
+            <div class="panel">
+                <h3>Add New Event</h3>
+
+                <form id="event-form">
+                    <label>Event Title:</label>
+                    <input type="text" id="event-title" required>
+
+                    <label>Event Date:</label>
+                    <input type="date" id="event-date" required>
+
+                    <label>Category:</label>
+                    <select id="category">
+                        <option value="Conference">Conference</option>
+                        <option value="Workshop">Workshop</option>
+                        <option value="Webinar">Webinar</option>
+                        <option value="Meetup">Meetup</option>
+                        <option value="Social">Social</option>
+                    </select>
+
+                    <label>Description:</label>
+                    <textarea id="description" required></textarea>
+
+                    <button type="submit" class="primary-btn">
+                        Add Event
+                    </button>
+                </form>
+            </div>
+
+        </section>
+
+        <!-- KEYBOARD DEMO -->
+        <div class="panel key-panel">
+            <h3>DOM Manipulation Demo</h3>
+            <div id="key-display" class="key-box">
+                Press any key...
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
